@@ -1,16 +1,15 @@
-## Hi there 👋
+##  👋Who am i
 
-<!--
-**tianyisama/tianyisama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 铸币
+- 擅长 继续 和 还是有问题
+- 擅长 ctrl+c 和 ctrl+v
+- Learning how to program worse
+- A SB
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫Contact me
+
+-   Ask me in [Issue](https://github.com/tianyisama/tianyisama/issues)
+-   My [GitHub](https://github.com/tianyisama)
+-   E-mail: ****
+-   ![这是访问量计数，如果看不到请刷新](https://visitor-badge.laobi.icu/badge?page_id=tianyisama.README)
